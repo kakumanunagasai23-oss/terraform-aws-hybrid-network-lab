@@ -1,0 +1,10 @@
+# Copy to terraform.tfvars and adjust. terraform.tfvars is git-ignored.
+region   = "us-east-1"
+project  = "hybrid-lab"
+az_count = 2
+
+# Turn on the VPN once you have a router with a public IP to connect.
+enable_vpn       = false
+# onprem_public_ip = "198.51.100.10"
+onprem_bgp_asn   = 65010
+onprem_cidrs     = ["192.168.0.0/16"]
